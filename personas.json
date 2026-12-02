@@ -54,6 +54,15 @@
     "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
   },
   {
+    "id": "fiona",
+    "platform": "android",
+    "profile": "Product designer, 34, owns a foldable and uses it unfolded, in English.",
+    "goal": "Use the main feature on the big inner screen and judge whether the layout adapts to a wide, almost square display.",
+    "locale": "en-US",
+    "geo": [37.7749, -122.4194],
+    "device": {"name": "Pixel Fold, Android 14", "profile": "pixel_fold", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
     "id": "ravi",
     "platform": "android",
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
